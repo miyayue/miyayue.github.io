@@ -1,0 +1,22 @@
+-> html
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oooh+Baby&display=swap" rel="stylesheet">
+
+
+-> css
+.oooh-baby-regular {
+  font-family: "Oooh Baby", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+-> imagem em powe no pinterest
+-> paleta no perfil do pinterest
+
+#ffefeb #fff6f6
+#fcc9b4 or #fee1d9
+#dc878e
+#a0685b
+#5d291e
